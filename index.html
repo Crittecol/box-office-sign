@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Box Office Showtimes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="sign" class="sign">
+    <header class="head">
+      <div class="head-left">
+        <div class="site" id="site"></div>
+        <div class="day" id="day"></div>
+      </div>
+      <div class="clock" id="clock"></div>
+    </header>
+
+    <section class="list" id="list"></section>
+
+    <footer class="foot">
+      <div class="pager" id="pager"></div>
+      <div class="status" id="status"></div>
+    </footer>
+  </main>
+
+  <!-- off-screen copy used to measure rows for paging -->
+  <div class="sign measure" id="measure" aria-hidden="true"><section class="list" id="measure-list"></section></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
